@@ -1,0 +1,124 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cores principais - baseadas no Google */
+:root {
+    --google-blue: #4285F4;
+    --google-red: #EA4335;
+    --google-yellow: #FBBC05;
+    --google-green: #34A853;
+    --background-color: #F1F3F4;
+    --text-color: #202124;
+    --header-bg: #4285F4;
+}
+
+/* Corpo e estilo básico */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--header-bg);
+    padding: 1rem 2rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: flex-start;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Seções do site */
+h1, h2, h3 {
+    color: var(--google-blue);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Estilo para lista de jogos */
+.game-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.game-item {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    min-width: 250px;
+    text-align: center;
+}
+
+button {
+    background-color: var(--google-green);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: var(--google-blue);
+}
+
+/* Estilos para acessibilidade */
+body.large-text p, body.large-text h1, body.large-text h2, body.large-text h3 {
+    font-size: 1.3rem;
+}
+
+body.high-contrast {
+    background-color: #202124;
+    color: white;
+}
+
+body.high-contrast button {
+    background-color: #FFBF00;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #F1F3F4;
+    font-size: 0.9rem;
+}
